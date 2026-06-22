@@ -1,0 +1,29 @@
+# react
+npm install react react-dom
+
+# vite & ts
+npm install -D vite
+npm install -D typescript
+
+# types
+npm install -D @types/node
+npm install -D @types/react @types/react-dom
+
+# react & react-compiler
+npm install -D @vitejs/plugin-react
+npm install -D @rolldown/plugin-babel @babel/core babel-plugin-react-compiler
+npm install -D @types/babel__core ## for ts
+
+# tailwind & dynamic class handle
+npm install -D tailwindcss @tailwindcss/vite
+npm install clsx tailwind-merge
+
+# utils
+npm install radash
+
+# search params state manager for react
+npm install nuqs
+
+# gsap
+npm install gsap
+npm install @gsap/react
