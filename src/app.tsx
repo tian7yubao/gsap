@@ -21,6 +21,8 @@ import { Ex17 } from "@/gsap/ex17"
 import { Ex18 } from "@/gsap/ex18"
 import { Ex19 } from "@/gsap/ex19"
 import { Ex20 } from "@/gsap/ex20"
+import { Ex21 } from "@/gsap/ex21"
+import { Ex22 } from "@/gsap/ex22"
 
 const TOC = [
     "核心补间(to/from/fromTo)",
@@ -43,13 +45,15 @@ const TOC = [
     "Flip 布局动画",
     "SVG 路径(MotionPath/DrawSVG)",
     "性能:quickTo 鼠标跟随",
+    "Observer 统一手势分页",
+    "MorphSVG 形状变形",
 ]
 
 export function App() {
     return (
         <div className="bg-slate-950">
             <header className="p-10 bg-cyan-400 text-slate-900">
-                <h1 className="text-4xl font-bold">GSAP 动画学习 · 20 例</h1>
+                <h1 className="text-4xl font-bold">GSAP 动画学习 · 22 例</h1>
                 <p className="mt-2 text-slate-800">从核心补间到插件与性能,按学习顺序逐步深入</p>
                 <ol className="mt-6 grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-1 text-sm list-decimal list-inside">
                     {TOC.map((t) => (
@@ -78,6 +82,8 @@ export function App() {
             <Ex18 />
             <Ex19 />
             <Ex20 />
+            <Ex21 />
+            <Ex22 />
         </div>
     )
 }
